@@ -16,6 +16,6 @@ export function useConfig(): ConfigData | undefined {
 
 export function useWhatsappLink(message: string): string {
   const config = useConfig();
-  const phone = config?.whatsapp ?? "31986641213";
+  const phone = config?.whatsapp ?? "5531990090132";
   return whatsappLink(phone, message);
 }
