@@ -30,8 +30,8 @@ function normalizeEmail(value: string) {
 
 const fallbackContatos: ContatoItem[] = [
   { titulo: "Estúdio", descricao: "R. Monte Simplon, 1363 — BH/MG" },
-  { titulo: "E-mail", descricao: "contato@flexstudios.com" },
-  { titulo: "Telefone", descricao: "+55 (31) 0000-0000" },
+  { titulo: "E-mail", descricao: "flexstudios.site@gmail.com" },
+  { titulo: "Telefone", descricao: "(31) 99009-0132" },
 ];
 
 const fallbackIcons = [MapPin, Mail, Phone];

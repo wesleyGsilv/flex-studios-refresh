@@ -8,8 +8,8 @@ export function Footer() {
   const description =
     config?.descricao_roda_pe ??
     "Estúdio de produção audiovisual e musical em Belo Horizonte. Tecnologia, criatividade e talento para transformar ideias em obras.";
-  const email = config?.email ?? "contato@flexstudios.com";
-  const telefone = config?.telefone;
+  const email = config?.email ?? "flexstudios.site@gmail.com";
+  const telefone = config?.telefone ?? "(31) 99009-0132";
   const redes = config?.rede ?? [];
 
   return (
