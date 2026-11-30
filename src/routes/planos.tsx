@@ -66,7 +66,7 @@ function Planos() {
 
   const [billing, setBilling] = useState<"avulso" | "mensal">("mensal");
   const config = useConfig();
-  const phone = config?.whatsapp ?? "31986641213";
+  const phone = config?.whatsapp ?? "5531990090132";
 
   const heroImage =
     getPlanosBannerImage(data?.banner_desktop) ||

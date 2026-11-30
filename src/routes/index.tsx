@@ -284,7 +284,7 @@ function Home() {
           <div className="relative aspect-[5/4] rounded-2xl overflow-hidden border border-border shadow-card">
             <iframe
               title="Mapa Flex Studios"
-              src="https://www.google.com/maps?q=R.+Monte+Simplicio,+1363,+Belo+Horizonte&output=embed"
+              src="https://www.google.com/maps?q=Flex+Studios,+R.+Monte+Simplon,+1363,+Salgado+Filho,+Belo+Horizonte+-+MG&output=embed"
               className="absolute inset-0 w-full h-full grayscale contrast-110"
               loading="lazy"
             />
