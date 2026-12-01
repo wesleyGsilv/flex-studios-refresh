@@ -11,7 +11,12 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   vite: {
     server: {
-      allowedHosts: ["flexstudios.com.br", "www.flexstudios.com.br"],
+      allowedHosts: [
+        "flexstudios.com.br",
+        "www.flexstudios.com.br",
+        "hml.flex.apigwrconstruct.com.br",
+        "www.hml.flex.apigwrconstruct.com.br",
+      ],
     },
   },
   tanstackStart: {
