@@ -22,14 +22,18 @@ export const Route = createFileRoute("/")({
   loader: ({ context }) => context.queryClient.ensureQueryData(homeQueryOptions),
   head: () => ({
     meta: [
-      { title: "Flex Studios — Estúdio de produção audiovisual e musical em BH" },
+      { title: "Estúdio de Gravação, Ensaio e Podcast em BH | Flex Studios" },
       {
         name: "description",
         content:
-          "Flex Studios: produção de vídeo, áudio, web clips, EAD e transmissão ao vivo em Belo Horizonte. 20+ anos transformando ideias em obras.",
+          "Sala de ensaio, estúdio de podcast com 4 câmeras 4K, gravação e locução no Salgado Filho, BH. Agende pelo WhatsApp.",
       },
-      { property: "og:title", content: "Flex Studios — Produção audiovisual e musical" },
-      { property: "og:description", content: "Estúdio completo em Belo Horizonte. Áudio, vídeo, EAD e transmissão." },
+      { property: "og:title", content: "Estúdio de Gravação, Ensaio e Podcast em BH | Flex Studios" },
+      {
+        property: "og:description",
+        content:
+          "Sala de ensaio, estúdio de podcast com 4 câmeras 4K, gravação e locução no Salgado Filho, BH. Agende pelo WhatsApp.",
+      },
     ],
   }),
 });
